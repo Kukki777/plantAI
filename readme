@@ -1,0 +1,2 @@
+cd "/Applications/CODING LIFE/PlantAI"
+./venv/bin/python Flask/app.py
